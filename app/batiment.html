@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bâtiment & TP - Le SAMOVI Group</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <!-- Header (identique à index.html) -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-placeholder2">
+                <img src="../logo.jpg" alt="Logo SAMOVI Group" style="height: 70px; width: 170px;" >
+            </div>
+            
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../index.html#accueil">Accueil</a></li>
+                    <li><a href="../index.html#about">À propos</a></li>
+                    <li><a href="../index.html#services">Secteurs</a></li>
+                    <li><a href="../index.html#values">Valeurs</a></li>
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main spécifique au secteur -->
+    <main>
+        <section class="sector">
+            <div class="container">
+                <h2>Bâtiment & Travaux Publics</h2>
+                <!--<div class="sector-images" style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 20px;">
+                    <img src="images/chantier1.jpg" alt="Chantier de construction" style="width: 250px; height: 160px; object-fit: cover; border-radius: 8px;">
+                    <img src="images/infrastructure2.jpg" alt="Pont moderne" style="width: 250px; height: 160px; object-fit: cover; border-radius: 8px;">
+                    <img src="images/btp3.jpg" alt="Travaux publics" style="width: 250px; height: 160px; object-fit: cover; border-radius: 8px;">
+                </div>-->
+                <p>Le SAMOVI Group s’engage dans la conception et la réalisation de projets de construction et d’infrastructures modernes, robustes et durables.</p>
+                <ul>
+                    <li>Construction de bâtiments résidentiels, commerciaux et industriels</li>
+                    <li>Travaux publics : routes, ponts, ouvrages hydrauliques</li>
+                    <li>Suivi et supervision de chantiers</li>
+                    <li>Respect des normes de sécurité et environnementales</li>
+                </ul>
+                <p>Nos équipes qualifiées travaillent avec rigueur et efficacité pour garantir des projets solides, innovants et adaptés aux besoins des clients et des communautés.</p>
+                <blockquote style="background: #f5f5f5; padding: 15px; border-left: 4px solid #007bff; margin: 20px 0;">
+                    Avec le SAMOVI Group, vos projets de construction prennent vie dans le respect des normes, de la qualité et de l’innovation.
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (identique à index.html) -->
+   <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo2">
+                        <img src="../logo.jpg" alt="Logo SAMOVI Group" style="height: 70px; width: 170px;" >
+                    </div>
+                    <p>Le SAMOVI Group propose des solutions innovantes et sûres dans six secteurs clés, avec une détermination ferme envers la qualité et l'excellence.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="../index.html#accueil">Accueil</a></li>
+                        <li><a href="../index.html#about">À propos</a></li>
+                        <li><a href="../index.html#services">Secteurs</a></li>
+                        <li><a href="../index.html#values">Valeurs</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Secteurs d'activité</h3>
+                    <ul>
+                        <li><a href="immobilier.html">Immobilier</a></li>
+                        <li><a href="batiment.html">Bâtiment & TP</a></li>
+                        <li><a href="genie-civil.html">Génie Civil</a></li>
+                        <li><a href="restauration.html">Restauration</a></li>
+                        <li><a href="services-divers.html">Services Divers</a></li>
+                        <li><a href="multimedia.html">Multimédia</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Réseaux sociaux</h3>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                        <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Le SAMOVI Group. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Script menu mobile -->
+    <script>
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-bars');
+            mobileMenuBtn.querySelector('i').classList.toggle('fa-times');
+        });
+    </script>
+</body>
+</html>
